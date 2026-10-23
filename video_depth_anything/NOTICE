@@ -1,0 +1,4 @@
+Video Depth Anything by ByteDance.
+Source: https://github.com/DepthAnything/Video-Depth-Anything
+Commit: 4f5ae23172ba60fd7bc11ef671cca678842c7072
+Local modifications: package-local alignment import; PyTorch SDPA spatial attention. App uses a disk-backed adapter for bounded-memory window inference.

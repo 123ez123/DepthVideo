@@ -1,0 +1,37 @@
+# Local runtimes and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.pytest_cache/
+.ruff_cache/
+
+# Model checkpoints are fetched from the official model hub
+models/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.onnx
+
+# Generated media, archives, and diagnostics
+results/
+outputs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.zip
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
